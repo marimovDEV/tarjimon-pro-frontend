@@ -1,0 +1,6 @@
+{
+  "name": "SignAI",
+  "description": "Real-time AI-Powered Sign Language Translator providing visionary communication clarity through live hand-tracking, transcription, and gesture database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
